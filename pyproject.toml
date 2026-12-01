@@ -26,9 +26,9 @@ typing-extensions = { version = ">=4.0", python = "<3.11" }
 [tool.poetry.group.dev.dependencies]
 flake8 = { version = ">=6.1,<8.0", python = "^3.8.1" }
 dawg2 = ">=0.12.1,<0.14.0"
-pytest = ">=7.4.1,<9.0.0"
+pytest = ">=7.4.1,<10.0.0"
 pytest-cov = ">=4.1,<8.0"
-ruff = ">=0.5.0,<0.17.4"
+ruff = ">=0.5.0,<0.17.7"
 coveralls = "^4.1.0"
 
 [build-system]
